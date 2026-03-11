@@ -1,0 +1,28 @@
+body {
+    list-style-type: square;
+}
+
+a:link {
+    color: red;
+    text-decoration: none;
+}
+
+a:visited {
+    color: green;
+}
+
+a:hover {
+    color: hotpink;
+}
+
+a:active {
+    color: blue;
+}
+
+a:focus {
+    outline: 2px solid orange;
+}
+
+a {
+    text-decoration: none;
+}
